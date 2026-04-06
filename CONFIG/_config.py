@@ -14,9 +14,9 @@ class Config(object):
     # IMPORTANT (REQUIRED) SETTINGS - start filling settings here 
     #######################################################        
     # Your bot name - Required (str)
-    BOT_NAME = "tgytdlp_test_bot"
+    BOT_NAME = "ytdlpbot"
     # A name for users - Required (str)
-    BOT_NAME_FOR_USERS = "tgytdlp_bot" #name in database
+    BOT_NAME_FOR_USERS = "ytdlpbot" #name in database
     # List of administrator IDs
     ADMIN = [00000000, 111111111111]
     ADMIN_USERNAME = "@"
@@ -28,7 +28,7 @@ class Config(object):
     # API HASH Telegram
     API_HASH = "abc0000000000000000000"
     # Bot token
-    BOT_TOKEN = "00000000000:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    BOT_TOKEN = "8241834064:AAEzMxazDCTvRBKYUSejhx9wUGTmQPluT-E"
     # Mini-app URL
     MINIAPP_URL = "https://t.me/tgytdlp_test_bot/?startapp"
     # Channel ID for logs (you can use the same 1 channel ID for all LOGS)
